@@ -1,0 +1,44 @@
+[06-Jan-2025 06:48:12 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 06:48:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/dxbitprojects/public_html/handwi/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 06:48:13 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 06:48:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/dxbitprojects/public_html/handwi/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 06:48:16 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 06:48:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/dxbitprojects/public_html/handwi/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 06:48:17 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 06:48:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/dxbitprojects/public_html/handwi/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 07:05:03 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 07:05:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/dxbitprojects/public_html/handwi/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 07:05:05 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 07:05:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/dxbitprojects/public_html/handwi/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 07:05:17 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[06-Jan-2025 07:05:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/handwi/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/dxbitprojects/public_html/handwi/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/handwi/public/index.php on line 34
+[21-Jan-2025 17:43:16 UTC] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/dxbitprojects/public_html/handwi/vendor/paragonie/sodium_compat/src/Compat.php on line 214
+[10-Mar-2025 09:31:42 UTC] PHP Fatal error:  Cannot redeclare App\Models\User::state() in /home/dxbitprojects/public_html/handwi/app/Models/User.php on line 84
+[10-Mar-2025 09:31:47 UTC] PHP Fatal error:  Cannot redeclare App\Models\User::state() in /home/dxbitprojects/public_html/handwi/app/Models/User.php on line 84
+[10-Mar-2025 09:31:56 UTC] PHP Fatal error:  Cannot redeclare App\Models\User::state() in /home/dxbitprojects/public_html/handwi/app/Models/User.php on line 84
+[10-Mar-2025 09:32:00 UTC] PHP Fatal error:  Cannot redeclare App\Models\User::state() in /home/dxbitprojects/public_html/handwi/app/Models/User.php on line 84
+[10-Mar-2025 09:32:03 UTC] PHP Fatal error:  Cannot redeclare App\Models\User::state() in /home/dxbitprojects/public_html/handwi/app/Models/User.php on line 84
+[10-Mar-2025 09:32:16 UTC] PHP Fatal error:  Cannot redeclare App\Models\User::state() in /home/dxbitprojects/public_html/handwi/app/Models/User.php on line 84
+[10-Mar-2025 09:32:23 UTC] PHP Fatal error:  Cannot redeclare App\Models\User::state() in /home/dxbitprojects/public_html/handwi/app/Models/User.php on line 84
+[10-Mar-2025 09:32:29 UTC] PHP Fatal error:  Cannot redeclare App\Models\User::state() in /home/dxbitprojects/public_html/handwi/app/Models/User.php on line 84
